@@ -1,0 +1,106 @@
+{
+  "name": "talky-avatar",
+  "displayName": "Talky Avatar",
+  "description": "Interactive avatar for VS Code with ClaudeCode integration",
+  "version": "0.1.0",
+  "publisher": "talky-avatar",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "talkyAvatar.showAvatar",
+        "title": "Show Talky Avatar"
+      },
+      {
+        "command": "talkyAvatar.hideAvatar",
+        "title": "Hide Talky Avatar"
+      },
+      {
+        "command": "talkyAvatar.testAnimation",
+        "title": "Test Avatar Animation"
+      },
+      {
+        "command": "talkyAvatar.startClaudeWithAvatar",
+        "title": "Start Claude with Avatar",
+        "category": "Talky Avatar"
+      }
+    ],
+    "configuration": {
+      "title": "Talky Avatar",
+      "properties": {
+        "talkyAvatar.character": {
+          "type": "string",
+          "enum": ["male1", "male2", "female1", "female2", "robot"],
+          "enumDescriptions": [
+            "男1（好青年）",
+            "男2（チャラ・金髪）",
+            "女1（明るめ、かわいい）",
+            "女2（落ち着き、黒髪）",
+            "ロボット（無機質・LED風の目）"
+          ],
+          "default": "male1",
+          "description": "使用するキャラクター"
+        },
+        "talkyAvatar.claudeIntegration": {
+          "type": "boolean",
+          "default": true,
+          "description": "ClaudeCodeとの連携を有効にする"
+        },
+        "talkyAvatar.emotionDetection": {
+          "type": "boolean",
+          "default": true,
+          "description": "テキストからの感情検出を有効にする"
+        },
+        "talkyAvatar.lipSyncMode": {
+          "type": "string",
+          "enum": ["phoneme", "random", "simple"],
+          "enumDescriptions": [
+            "音素解析による正確なリップシンク",
+            "ランダムな口パクアニメーション",
+            "シンプルな母音サイクル"
+          ],
+          "default": "simple",
+          "description": "口パクモード"
+        },
+        "talkyAvatar.speechSpeed": {
+          "type": "number",
+          "default": 1.0,
+          "minimum": 0.5,
+          "maximum": 2.0,
+          "description": "口パクスピード（0.5-2.0）"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "webpack",
+    "watch": "webpack --watch",
+    "package": "webpack --mode production --devtool hidden-source-map",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "vscode-test",
+    "test-extension": "npm run compile && code --extensionDevelopmentPath=."
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3",
+    "@vscode/test-cli": "^0.0.4",
+    "@vscode/test-electron": "^2.3.8",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4",
+    "ts-loader": "^9.5.1"
+  },
+  "dependencies": {}
+}
