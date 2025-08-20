@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "male1",
+      "name": "男1（好青年）",
+      "atlas": "male1.webp",
+      "palette": {
+        "hair": "#3b3b3b",
+        "skin": "#f0c7a8",
+        "accent": "#2da1ff",
+        "bg": "#0b0f14"
+      },
+      "offsets": {
+        "browY": -52,
+        "eyeY": -20,
+        "mouthY": 24,
+        "mouthOpenPx": 8
+      },
+      "scale": 1.0
+    },
+    {
+      "id": "male2",
+      "name": "男2（チャラ・金髪）",
+      "atlas": "male2.webp",
+      "palette": {
+        "hair": "#f5d34f",
+        "skin": "#efc5a6",
+        "accent": "#ff3ea5",
+        "bg": "#0b0f14"
+      },
+      "offsets": {
+        "browY": -52,
+        "eyeY": -20,
+        "mouthY": 24,
+        "mouthOpenPx": 8
+      },
+      "scale": 1.0
+    },
+    {
+      "id": "female1",
+      "name": "女1（明るめ、かわいい）",
+      "atlas": "female1.webp",
+      "palette": {
+        "hair": "#8a67ff",
+        "skin": "#f6d2c3",
+        "accent": "#ff7ab6",
+        "bg": "#0b0f14"
+      },
+      "offsets": {
+        "browY": -52,
+        "eyeY": -20,
+        "mouthY": 24,
+        "mouthOpenPx": 8
+      },
+      "scale": 1.0
+    },
+    {
+      "id": "female2",
+      "name": "女2（落ち着き、黒髪）",
+      "atlas": "female2.webp",
+      "palette": {
+        "hair": "#1c1c1c",
+        "skin": "#f0cdbd",
+        "accent": "#5cc2b5",
+        "bg": "#0b0f14"
+      },
+      "offsets": {
+        "browY": -52,
+        "eyeY": -20,
+        "mouthY": 24,
+        "mouthOpenPx": 8
+      },
+      "scale": 1.0
+    },
+    {
+      "id": "robot",
+      "name": "ロボット",
+      "atlas": "robot.webp",
+      "palette": {
+        "metal": "#9aa3ad",
+        "light": "#36d9ff",
+        "accent": "#00ffd9",
+        "bg": "#0b0f14"
+      },
+      "offsets": {
+        "browY": -50,
+        "eyeY": -18,
+        "mouthY": 28,
+        "mouthOpenPx": 6
+      },
+      "scale": 1.0
+    }
+  ]
+}
